@@ -1,0 +1,334 @@
+<svg
+  width="2120"
+  height="1639"
+  viewBox="0 0 2120 1639"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  class="background-svg"
+>
+  <defs>
+    <!-- EXISTING FILTERS (Static Background Elements Only) -->
+    <filter
+      id="filter0_iiif_361_252"
+      x="207.454"
+      y="-54.4028"
+      width="1438.18"
+      height="1726.6"
+      filterUnits="userSpaceOnUse"
+      color-interpolation-filters="sRGB"
+    >
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend
+        mode="normal"
+        in="SourceGraphic"
+        in2="BackgroundImageFix"
+        result="shape"
+      />
+      <feColorMatrix
+        in="SourceAlpha"
+        type="matrix"
+        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+        result="hardAlpha"
+      />
+      <feOffset dy="35.1389" />
+      <feGaussianBlur stdDeviation="31.9444" />
+      <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+      <feColorMatrix
+        type="matrix"
+        values="0 0 0 0 0.236255 0 0 0 0 0.325359 0 0 0 0 1 0 0 0 1 0"
+      />
+      <feBlend mode="normal" in2="shape" result="effect1_innerShadow_361_252" />
+      <feColorMatrix
+        in="SourceAlpha"
+        type="matrix"
+        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+        result="hardAlpha"
+      />
+      <feOffset />
+      <feGaussianBlur stdDeviation="23.9583" />
+      <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+      <feColorMatrix
+        type="matrix"
+        values="0 0 0 0 0.378688 0 0 0 0 0.378688 0 0 0 0 0.378688 0 0 0 0.9 0"
+      />
+      <feBlend
+        mode="normal"
+        in2="effect1_innerShadow_361_252"
+        result="effect2_innerShadow_361_252"
+      />
+      <feColorMatrix
+        in="SourceAlpha"
+        type="matrix"
+        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+        result="hardAlpha"
+      />
+      <feOffset dx="-63.8889" dy="-55.9028" />
+      <feGaussianBlur stdDeviation="35.9375" />
+      <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+      <feColorMatrix
+        type="matrix"
+        values="0 0 0 0 0.0610195 0 0 0 0 0.203236 0 0 0 0 0.7721 0 0 0 0.9 0"
+      />
+      <feBlend
+        mode="normal"
+        in2="effect2_innerShadow_361_252"
+        result="effect3_innerShadow_361_252"
+      />
+      <feGaussianBlur
+        stdDeviation="0.75"
+        result="effect4_foregroundBlur_361_252"
+      />
+    </filter>
+
+    <filter
+      id="filter1_f_361_252"
+      x="0"
+      y="249.28"
+      width="1352"
+      height="1352"
+      filterUnits="userSpaceOnUse"
+      color-interpolation-filters="sRGB"
+    >
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend
+        mode="normal"
+        in="SourceGraphic"
+        in2="BackgroundImageFix"
+        result="shape"
+      />
+      <feGaussianBlur
+        stdDeviation="250"
+        result="effect1_foregroundBlur_361_252"
+      />
+    </filter>
+    <filter
+      id="filter2_f_361_252"
+      x="893"
+      y="374.28"
+      width="1227"
+      height="1227"
+      filterUnits="userSpaceOnUse"
+      color-interpolation-filters="sRGB"
+    >
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend
+        mode="normal"
+        in="SourceGraphic"
+        in2="BackgroundImageFix"
+        result="shape"
+      />
+      <feGaussianBlur
+        stdDeviation="250"
+        result="effect1_foregroundBlur_361_252"
+      />
+    </filter>
+    <filter
+      id="filter3_f_361_252"
+      x="1320"
+      y="355.28"
+      width="387"
+      height="387"
+      filterUnits="userSpaceOnUse"
+      color-interpolation-filters="sRGB"
+    >
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend
+        mode="normal"
+        in="SourceGraphic"
+        in2="BackgroundImageFix"
+        result="shape"
+      />
+      <feGaussianBlur
+        stdDeviation="50"
+        result="effect1_foregroundBlur_361_252"
+      />
+    </filter>
+    <filter
+      id="filter4_f_361_252"
+      x="189"
+      y="727.28"
+      width="387"
+      height="387"
+      filterUnits="userSpaceOnUse"
+      color-interpolation-filters="sRGB"
+    >
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend
+        mode="normal"
+        in="SourceGraphic"
+        in2="BackgroundImageFix"
+        result="shape"
+      />
+      <feGaussianBlur
+        stdDeviation="50"
+        result="effect1_foregroundBlur_361_252"
+      />
+    </filter>
+
+    <!-- OPTIMIZED: Simpler mask without nested blur filter -->
+    <mask id="soft-glow-mask" maskUnits="userSpaceOnUse">
+      <!-- Outer Limit (White) -->
+      <path
+        d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+        stroke="white"
+        stroke-width="271"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        fill="none"
+      />
+
+      <!-- Inner Cutout (Black) -->
+      <path
+        d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+        stroke="black"
+        stroke-width="270"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        fill="none"
+      />
+    </mask>
+
+    <!-- CSS-based animations for better performance than SMIL -->
+    <style>
+      @keyframes light-flow-slow {
+        from { stroke-dashoffset: 1000; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes light-flow-fast {
+        from { stroke-dashoffset: 1000; }
+        to { stroke-dashoffset: 0; }
+      }
+      .anim-slow-1 { animation: light-flow-slow 13s linear infinite; }
+      .anim-slow-2 { animation: light-flow-slow 13s linear infinite; }
+      .anim-slow-3 { animation: light-flow-slow 13s linear infinite; }
+      .anim-fast-1 { animation: light-flow-fast 9s linear infinite; }
+      .anim-fast-2 { animation: light-flow-fast 9s linear infinite; }
+      .anim-fast-3 { animation: light-flow-fast 9s linear infinite; }
+      /* GPU acceleration hint */
+      .animated-path { will-change: stroke-dashoffset; }
+    </style>
+  </defs>
+
+  <!-- 1. ORIGINAL STATIC DESIGN (Base Layer) -->
+  <g filter="url(#filter0_iiif_361_252)">
+    <path
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#111111"
+      stroke-width="279.514"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Background Blobs -->
+  <g style="mix-blend-mode: luminosity" filter="url(#filter1_f_361_252)">
+    <path
+      d="M676 749.28C578.798 749.28 500 828.078 500 925.28C500 1022.48 578.798 1101.28 676 1101.28C773.202 1101.28 852 1022.48 852 925.28C852 828.078 773.202 749.28 676 749.28Z"
+      fill="#00F2FF"
+    />
+  </g>
+  <g style="mix-blend-mode: lighten" filter="url(#filter2_f_361_252)">
+    <path
+      d="M1506.5 874.28C1443.82 874.28 1393 925.095 1393 987.78C1393 1050.46 1443.82 1101.28 1506.5 1101.28C1569.18 1101.28 1620 1050.46 1620 987.78C1620 925.095 1569.18 874.28 1506.5 874.28Z"
+      fill="#00FFBF"
+    />
+  </g>
+  <g filter="url(#filter3_f_361_252)">
+    <path
+      d="M1513.5 455.28C1461.86 455.28 1420 497.141 1420 548.78C1420 600.418 1461.86 642.28 1513.5 642.28C1565.14 642.28 1607 600.418 1607 548.78C1607 497.141 1565.14 455.28 1513.5 455.28Z"
+      fill="#1A1A1A"
+    />
+  </g>
+  <g filter="url(#filter4_f_361_252)">
+    <path
+      d="M382.5 827.28C330.861 827.28 289 869.141 289 920.78C289 972.418 330.861 1014.28 382.5 1014.28C434.139 1014.28 476 972.418 476 920.78C476 869.141 434.139 827.28 382.5 827.28Z"
+      fill="#1A1A1A"
+    />
+  </g>
+
+  <!-- GROUP 1: Slower (13s), 3 Lights - NO MOTION BLUR FILTER -->
+  <g mask="url(#soft-glow-mask)" style="mix-blend-mode: screen">
+    <!-- Tail -->
+    <path
+      class="animated-path anim-slow-1"
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#FFFFFF"
+      stroke-width="280"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      pathLength="1000"
+      stroke-dasharray="80 170"
+      opacity="0.05"
+    />
+    <!-- Body -->
+    <path
+      class="animated-path anim-slow-2"
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#FFFFFF"
+      stroke-width="280"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      pathLength="1000"
+      stroke-dasharray="40 210"
+      opacity="0.15"
+    />
+    <!-- Core -->
+    <path
+      class="animated-path anim-slow-3"
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#FFFFFF"
+      stroke-width="280"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      pathLength="1000"
+      stroke-dasharray="10 240"
+      opacity="0.4"
+    />
+  </g>
+
+  <!-- GROUP 2: Faster (9s), 3 Lights - NO MOTION BLUR FILTER -->
+  <g mask="url(#soft-glow-mask)" style="mix-blend-mode: screen">
+    <!-- Tail -->
+    <path
+      class="animated-path anim-fast-1"
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#FFFFFF"
+      stroke-width="280"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      pathLength="1000"
+      stroke-dasharray="100 233"
+      opacity="0.05"
+    />
+    <!-- Body -->
+    <path
+      class="animated-path anim-fast-2"
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#FFFFFF"
+      stroke-width="280"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      pathLength="1000"
+      stroke-dasharray="50 283"
+      opacity="0.2"
+    />
+    <!-- Core -->
+    <path
+      class="animated-path anim-fast-3"
+      d="M878 141.28L415.176 932.56C403.408 952.68 422.511 976.761 444.78 969.879L1470.69 652.846C1493.02 645.943 1512.14 670.177 1500.22 690.291L1022 1497.28"
+      stroke="#FFFFFF"
+      stroke-width="280"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      pathLength="1000"
+      stroke-dasharray="15 318"
+      opacity="0.5"
+    />
+  </g>
+</svg>

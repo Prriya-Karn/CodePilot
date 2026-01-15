@@ -1,0 +1,45 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  /* Primary neon blue */
+  --ifm-color-primary: #2f5bff;
+
+  --ifm-color-primary-dark: #2447cc;
+  --ifm-color-primary-darker: #1e3fb8;
+  --ifm-color-primary-darkest: #162e8a;
+
+  --ifm-color-primary-light: #4c73ff;
+  --ifm-color-primary-lighter: #6a8cff;
+  --ifm-color-primary-lightest: #8aa5ff;
+
+  --ifm-code-font-size: 95%;
+
+  /* Code highlight */
+  --docusaurus-highlighted-code-line-bg: rgba(47, 91, 255, 0.15);
+}
+
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #3b6cff;
+
+  --ifm-color-primary-dark: #2f5bff;
+  --ifm-color-primary-darker: #294fe6;
+  --ifm-color-primary-darkest: #1e3cb3;
+
+  --ifm-color-primary-light: #5a83ff;
+  --ifm-color-primary-lighter: #7a9cff;
+  --ifm-color-primary-lightest: #9bb5ff;
+
+  --docusaurus-highlighted-code-line-bg: rgba(59, 108, 255, 0.25);
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
